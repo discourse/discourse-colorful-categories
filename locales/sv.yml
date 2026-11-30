@@ -5,3 +5,10 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: "Visar kategorifärger på fler ställen i gränssnittet"
+    settings:
+      use_category_color_in_composer: inaktivera för att använda skrivfönstrets standardfärger
+      use_category_color_in_header: inaktivera för att använda sidhuvudets standardfärger
+      use_category_color_in_timeline: inaktivera för att använda tidslinjens standardfärger
+      use_category_color_in_buttons: inaktivera för att använda knapparnas standardfärger
